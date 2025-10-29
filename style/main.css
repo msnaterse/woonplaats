@@ -1,0 +1,126 @@
+:root {
+  --gap: 16px;
+  --panel-bg: cornflowerblue;
+  --panel-border: 5px dotted royalblue;
+  --card-bg: steelblue;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: lightsteelblue;
+  font-family: "Times New Roman", Times, serif;
+}
+
+header {
+  background-image: url('../afbeeldingen/zevenbergen.jpeg');
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  color: lightblue;
+  padding: 20px;
+  min-height: 140px;
+  margin-bottom: 16px;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+p {
+  margin: 8px;
+  line-height: 1.5;
+}
+
+
+.row {
+  display: block;  
+  padding: 0 var(--gap);
+}
+
+[class*="col-"] {
+  width: 100%;
+  margin-bottom: var(--gap);
+}
+
+.col-2, .col-9 {
+  background: var(--panel-bg);
+  border: var(--panel-border);
+  padding: var(--gap);
+}
+
+.col-2 ul {
+  padding-left: 20px;
+  list-style: square;
+}
+
+.de-bakkerij, .de-zeemeermin {
+  background: var(--card-bg);
+  padding: var(--gap);
+  margin-bottom: var(--gap);
+  border-radius: 8px;
+}
+
+
+.de-bakkerij img,
+.de-zeemeermin img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 12px auto;
+  border-radius: 6px;
+}
+
+footer {
+  text-align: center;
+  background: var(--panel-bg);
+  padding: 12px;
+  color: black;
+}
+
+
+@media (min-width: 768px) {
+  body {
+    background-color: lightskyblue;
+  }
+
+  .row {
+    display: flex; 
+    align-items: flex-start;
+    gap: var(--gap);
+  }
+
+  .col-2 {
+    flex: 0 0 20%; 
+  }
+
+  .col-9 {
+    flex: 1; 
+  }
+
+ 
+  .col-9 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gap);
+  }
+
+  .de-bakkerij {
+    flex: 1 1 48%;
+  }
+
+  .de-zeemeermin {
+    flex: 1 1 48%;
+  }
+
+  .de-bakkerij img,
+  .de-zeemeermin img {
+    float: right;
+    width: 220px;
+    margin: 0 0 10px 16px;
+  }
+}
